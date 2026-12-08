@@ -35,6 +35,10 @@ $gangIconsSrc = Join-Path $root "gang-icons"
 if (Test-Path $gangIconsSrc) {
   Copy-Item $gangIconsSrc (Join-Path $dist "gang-icons") -Recurse -Force
 }
+$achIconsSrc = Join-Path $root "achievement-icons"
+if (Test-Path $achIconsSrc) {
+  Copy-Item $achIconsSrc (Join-Path $dist "achievement-icons") -Recurse -Force
+}
 
 Write-Host "==> Validating local asset references in dist/index.html..."
 $html = Get-Content -Raw -Encoding UTF8 (Join-Path $dist "index.html")

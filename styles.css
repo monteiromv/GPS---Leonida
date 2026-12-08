@@ -1999,3 +1999,13 @@ html.light .auth-field input {
   object-fit: contain;
   display: block;
 }
+
+.ach-icon-img {
+  width: 42px;
+  height: 42px;
+  border-radius: 8px;
+  object-fit: cover;
+  flex-shrink: 0;
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  background: #1a1026;
+}
