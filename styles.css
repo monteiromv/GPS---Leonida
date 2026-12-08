@@ -1977,3 +1977,25 @@ html.light .auth-field input {
     grid-template-columns: 1fr;
   }
 }
+
+/* Custom Gang Operation Icons */
+.subcat-icon .gang-custom-icon {
+  width: 18px;
+  height: 18px;
+  object-fit: contain;
+  display: block;
+  border-radius: 4px;
+}
+
+.poi-marker:has(.gang-custom-icon) {
+  background-color: #160d24 !important;
+  border: 1.5px solid #facc15;
+  padding: 2px;
+}
+
+.poi-marker .gang-custom-icon {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}

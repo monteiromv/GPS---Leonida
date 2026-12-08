@@ -31,6 +31,10 @@ foreach ($file in $prodFiles) {
   }
   Copy-Item $src (Join-Path $dist $file) -Force
 }
+$gangIconsSrc = Join-Path $root "gang-icons"
+if (Test-Path $gangIconsSrc) {
+  Copy-Item $gangIconsSrc (Join-Path $dist "gang-icons") -Recurse -Force
+}
 
 Write-Host "==> Validating local asset references in dist/index.html..."
 $html = Get-Content -Raw -Encoding UTF8 (Join-Path $dist "index.html")

@@ -83,6 +83,10 @@
   }
 
   function iconSvg(name) {
+    if (name && name.startsWith('gang:')) {
+      const file = name.slice(5);
+      return `<img class="gang-custom-icon" src="gang-icons/${file}" alt="" loading="lazy" />`;
+    }
     const path = ICONS[name] || ICONS['map-pin'];
     return `<svg viewBox="0 0 24 24">${path}</svg>`;
   }
